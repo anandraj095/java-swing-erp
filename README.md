@@ -17,11 +17,3 @@ Domain model, data layer, login and access control.
 **Note:** the Swing screens are not in this repository yet, so it does not compile as is.
 
 d. README for medical-report-system. It opens with "Assumptions" and never says what the project is. Open README.md → pencil icon → paste this at the very top → Commit changes.
-# Medical Report Processing System
-
-A full-stack app that validates, de-duplicates and stores blood-test (CBC) CSV files, then flags results that need review.
-
-- **Backend:** Python, FastAPI, SQLAlchemy, MySQL
-- **Frontend:** React
-- **Duplicates:** SHA-256 hashes of files and of normalised rows
-- **Flags:** abnormal values, sudden changes between visits, and conflicting same-day results from different machines
