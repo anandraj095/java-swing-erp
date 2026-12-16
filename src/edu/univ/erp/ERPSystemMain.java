@@ -26,8 +26,7 @@ public class ERPSystemMain {
     private static final String ERP_URL  = HOST + ERP_DB  + "?allowMultiQueries=true&serverTimezone=UTC";
 
     private static final String USER = "root";
-    private static final String PASS = "Neha@0107";
-
+    private static final String PASS = System.getenv("DB_PASSWORD");
     // ===== SHARED OBJECTS =====
     private static Connection authConn;
     private static Connection erpConn;
