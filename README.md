@@ -15,5 +15,3 @@ A university ERP in Java and MySQL for students, instructors and admins. Built b
 Domain model, data layer, login and access control.
 
 **Note:** the Swing screens are not in this repository yet, so it does not compile as is.
-
-d. README for medical-report-system. It opens with "Assumptions" and never says what the project is. Open README.md → pencil icon → paste this at the very top → Commit changes.
