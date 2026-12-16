@@ -1,3 +1,5 @@
+# University ERP System
+
 A university ERP in Java and MySQL for students, instructors and admins. Built by a team of 4, Aug-Dec 2025.
 
 ## Features
